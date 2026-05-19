@@ -1,14 +1,14 @@
 # PlantClassifier
 
-Добро пожаловать в документацию PlantClassifier — распределённой системы для GPU-ускоренной классификации изображений растений на платформе Elixir/OTP.
+Welcome to the PlantClassifier documentation — a distributed GPU-accelerated system for plant image classification built on Elixir/OTP.
 
-**Ключевые возможности:**
-- Загрузка изображений через веб‑интерфейс Phoenix
-- Асинхронная обработка через очередь Oban + PostgreSQL
-- Инференс модели ViT с помощью Bumblebee + EXLA (CUDA)
-- Динамический батчинг через Nx.Serving
-- Горизонтальное масштабирование
+**Key Features:**
+- Web interface for image upload (Phoenix)
+- Asynchronous processing via Oban + PostgreSQL
+- ViT model inference with Bumblebee + EXLA (CUDA)
+- Dynamic batching with Nx.Serving
+- Horizontal scalability
 
-**Документация:**
-- [[Архитектура]] — как устроена система
-- [[Бенчмарки и развёртывание]] — как тестировать и запускать
+**Documentation:**
+- [[Architecture]] — system components and design
+- [[Benchmarks and Deployment]] — how to run tests and deploy
